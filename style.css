@@ -139,12 +139,12 @@ h1 {
   width: 500px;
 }
 
-.dots {
+.circles {
   display: flex;
   gap: 8px;
 }
 
-.dot {
+.circle {
   width: 25px;
   height: 25px;
   background: #fff;
@@ -152,7 +152,7 @@ h1 {
   opacity: 0.4;
 }
 
-.dot.longy {
+.circle.longy {
   width: 45px;
   border-radius: 10px;
   background: #ff0000;
